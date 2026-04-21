@@ -1,0 +1,6 @@
+# BGE-M3 本地 Embedding + Qdrant 依赖
+sentence-transformers>=3.0.0
+qdrant-client>=1.9.0
+
+# 可选：加速推理（有 GPU 时）
+# torch  # 已随 sentence-transformers 自动安装
